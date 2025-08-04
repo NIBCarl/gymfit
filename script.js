@@ -61,16 +61,52 @@ pricingCards.forEach(card => {
     });
 });
 
-// Mobile menu toggle (for future implementation)
-const mobileMenuButton = document.createElement('button');
-mobileMenuButton.innerHTML = '☰';
-mobileMenuButton.classList.add('mobile-menu-button');
+// Mobile menu toggle functionality
+const mobileMenuToggle = document.getElementById('mobileMenuToggle');
+const nav = document.getElementById('nav');
+const navLinks = document.querySelectorAll('.nav ul li a');
 
-const headerContainer = document.querySelector('.header .container');
-if (headerContainer) {
-    // This would be implemented if we add mobile menu functionality
-    // headerContainer.appendChild(mobileMenuButton);
+// Toggle mobile menu
+if (mobileMenuToggle && nav) {
+    mobileMenuToggle.addEventListener('click', function() {
+        nav.classList.toggle('active');
+        this.classList.toggle('active');
+        
+        // Prevent body scroll when menu is open
+        if (nav.classList.contains('active')) {
+            document.body.style.overflow = 'hidden';
+        } else {
+            document.body.style.overflow = '';
+        }
+    });
 }
+
+// Close mobile menu when clicking on nav links
+navLinks.forEach(link => {
+    link.addEventListener('click', function() {
+        nav.classList.remove('active');
+        mobileMenuToggle.classList.remove('active');
+        document.body.style.overflow = '';
+    });
+});
+
+// Close mobile menu when clicking outside
+document.addEventListener('click', function(e) {
+    if (!nav.contains(e.target) && !mobileMenuToggle.contains(e.target)) {
+        nav.classList.remove('active');
+        mobileMenuToggle.classList.remove('active');
+        document.body.style.overflow = '';
+    }
+});
+
+// Close mobile menu on window resize
+window.addEventListener('resize', function() {
+    if (window.innerWidth > 768) {
+        nav.classList.remove('active');
+        mobileMenuToggle.classList.remove('active');
+        document.body.style.overflow = '';
+    }
+});
 
 // Animation for elements when they come into view
 const animateOnScroll = function() {
