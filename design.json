@@ -1,0 +1,162 @@
+{
+    "designSystem": {
+      "name": "Athlytex Fitness Landing Page",
+      "description": "A modern, energetic, and premium design system for a fitness or gym website. The style is clean and motivating, using a strong color palette, dynamic imagery, and clear typography to guide the user through the services and offerings.",
+      "style": "Modern, Premium, Energetic, Clean",
+      "structure": {
+        "layout": {
+          "type": "Single Column",
+          "maxWidth": "1200px",
+          "gutters": "24px",
+          "sectionSpacing": "80px"
+        },
+        "header": {
+          "position": "Sticky",
+          "backgroundColor": "rgba(10, 10, 10, 0.8)",
+          "backdropFilter": "blur(10px)",
+          "padding": "20px 40px",
+          "elements": ["Logo", "Navigation Links", "CTA Button"]
+        },
+        "footer": {
+          "backgroundColor": "#1a0000",
+          "padding": "60px 40px",
+          "layout": "Multi-column",
+          "elements": ["Logo", "Navigation Links", "Social Media Links", "Contact Info"]
+        }
+      },
+      "colors": {
+        "primary": "#ff0000",
+        "secondary": "#ffffff",
+        "background": {
+          "main": "#ffffff",
+          "darkSection": "#0a0a0a",
+          "darkFooter": "#1a0000"
+        },
+        "text": {
+          "primary": "#000000",
+          "secondary": "#4a4a4a",
+          "light": "#ffffff"
+        },
+        "accent": "#e0e0e0"
+      },
+      "typography": {
+        "headings": {
+          "fontFamily": "'Poppins', sans-serif",
+          "fontWeight": "700",
+          "color": "colors.text.primary",
+          "textTransform": "Capitalize"
+        },
+        "body": {
+          "fontFamily": "'Roboto', sans-serif",
+          "fontWeight": "400",
+          "fontSize": "16px",
+          "lineHeight": "1.6",
+          "color": "colors.text.secondary"
+        },
+        "links": {
+          "color": "colors.primary",
+          "hoverState": "underline"
+        }
+      },
+      "components": {
+        "buttons": {
+          "primary": {
+            "backgroundColor": "colors.primary",
+            "color": "colors.secondary",
+            "borderRadius": "8px",
+            "padding": "12px 24px",
+            "fontWeight": "600",
+            "hoverState": {
+              "backgroundColor": "darken(colors.primary, 10%)"
+            }
+          },
+          "secondary": {
+            "backgroundColor": "transparent",
+            "color": "colors.primary",
+            "border": "2px solid colors.primary",
+            "borderRadius": "8px",
+            "padding": "10px 22px",
+            "fontWeight": "600",
+            "hoverState": {
+              "backgroundColor": "colors.primary",
+              "color": "colors.secondary"
+            }
+          }
+        },
+        "cards": {
+          "pricing": {
+            "backgroundColor": "#f9f9f9",
+            "borderRadius": "12px",
+            "padding": "30px",
+            "boxShadow": "0 4px 12px rgba(0, 0, 0, 0.05)",
+            "border": "1px solid #e0e0e0",
+            "highlighted": {
+              "backgroundColor": "#333333",
+              "color": "#ffffff",
+              "transform": "scale(1.05)"
+            }
+          },
+          "testimonials": {
+            "backgroundColor": "#ffffff",
+            "borderRadius": "8px",
+            "padding": "24px",
+            "border": "1px solid #e0e0e0",
+            "textAlign": "center"
+          }
+        },
+        "forms": {
+          "inputs": {
+            "backgroundColor": "#ffffff",
+            "border": "1px solid #cccccc",
+            "borderRadius": "8px",
+            "padding": "12px",
+            "focusState": {
+              "borderColor": "colors.primary",
+              "boxShadow": "0 0 0 2px rgba(255, 0, 0, 0.2)"
+            }
+          }
+        }
+      },
+      "backgroundDesign": {
+        "description": "The background features subtle, large-scale, semi-transparent abstract shapes and icons that add depth and reinforce the fitness theme without distracting from the main content. These shapes have a soft, blurred effect and are layered behind the content sections.",
+        "elements": [
+          {
+            "type": "SVG Shape",
+            "shape": "A large, faint silhouette of a running figure.",
+            "placement": "Behind the 'Let's Build A Stronger, Healthier You' section.",
+            "style": {
+              "color": "#f0f0f0",
+              "opacity": "0.5",
+              "filter": "blur(5px)"
+            },
+            "animation": {
+              "type": "Parallax",
+              "speed": "-0.1"
+            }
+          },
+          {
+            "type": "Gradient",
+            "shape": "A large, radial gradient with a soft red glow.",
+            "placement": "In the background of dark sections like the header and footer.",
+            "style": {
+              "colors": ["rgba(255, 0, 0, 0.2)", "transparent"],
+              "position": "top center",
+              "blendMode": "multiply"
+            },
+            "animation": "None"
+          }
+        ]
+      }
+    },
+    "imagePrompts": {
+      "heroImage": "A dynamic, high-contrast, full-shot photo of a muscular African American male athlete running towards the camera with intense focus. The background is dark and moody with a subtle red lighting effect from the side. The image should convey power, determination, and peak physical condition. Cinematic style.",
+      "aboutImage": "A powerful, detailed shot of the muscular back of a Caucasian male weightlifter in a dimly lit, modern gym. He should be in the middle of a pull-up or lifting weights, with visible muscle definition. The focus is on strength and form. The lighting should be dramatic, highlighting the contours of the muscles.",
+      "servicesImages": [
+        "A bright, candid shot of a male and female couple jogging together on treadmills in a modern gym with large windows.",
+        "A close-up action shot of a person lifting a heavy barbell in a gym setting, with chalk dust in the air. Focus on the intensity and effort.",
+        "A group fitness class, like HIIT or spinning, with an energetic instructor and engaged participants of diverse backgrounds. The atmosphere should be dynamic and motivating.",
+        "A serene image of a person practicing yoga or stretching in a calm, well-lit studio area of the gym, emphasizing flexibility and mindfulness."
+      ],
+      "trustSectionImage": "An authentic, slightly candid photo of a personal trainer with a friendly and encouraging expression, talking to a small group of engaged gym members. The setting is a clean, modern gym. The image should evoke a sense of community, trust, and expert guidance."
+    }
+  }
